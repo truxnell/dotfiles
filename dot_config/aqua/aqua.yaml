@@ -25,7 +25,7 @@ packages:
   - name: mikefarah/yq@v4.54.3
   - name: github/hub@v2.14.2
   - name: jesseduffield/lazygit@v0.67.0
-  - name: sbstp/kubie@v0.28.0
+  - name: sbstp/kubie@v0.28.1
   - name: yannh/kubeconform@v0.8.0
   - name: cue-lang/cue@v0.18.0
   - name: kopia/kopia@v0.23.1
