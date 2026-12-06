@@ -30,7 +30,7 @@ packages:
   - name: cue-lang/cue@v0.18.0
   - name: kopia/kopia@v0.23.1
   - name: gruntwork-io/terragrunt@v1.2.4
-  - name: topgrade-rs/topgrade@v17.17.0
+  - name: topgrade-rs/topgrade@v18.0.0
   - name: bitwarden/clients@cli-v2026.11.1
   - name: sachaos/viddy@v1.3.1
   - name: sharkdp/vivid@v0.11.1
