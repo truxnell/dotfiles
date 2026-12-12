@@ -37,4 +37,4 @@ packages:
   - name: gohugoio/hugo/hugo-extended@v0.172.1
   - name: denoland/deno@v2.9.9
   - name: cloudflare/cloudflared@2026.12.0
-  - name: atuinsh/atuin@v18.27.0
+  - name: atuinsh/atuin@v18.28.0
