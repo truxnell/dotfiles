@@ -36,5 +36,5 @@ packages:
   - name: sharkdp/vivid@v0.11.1
   - name: gohugoio/hugo/hugo-extended@v0.172.3
   - name: denoland/deno@v2.9.9
-  - name: cloudflare/cloudflared@2026.12.1
+  - name: cloudflare/cloudflared@2026.12.2
   - name: atuinsh/atuin@v18.28.0
