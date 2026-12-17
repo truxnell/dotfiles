@@ -27,7 +27,7 @@ packages:
   - name: jesseduffield/lazygit@v0.68.0
   - name: sbstp/kubie@v0.28.1
   - name: yannh/kubeconform@v0.8.0
-  - name: cue-lang/cue@v0.18.0
+  - name: cue-lang/cue@v0.18.1
   - name: kopia/kopia@v0.23.1
   - name: gruntwork-io/terragrunt@v1.2.4
   - name: topgrade-rs/topgrade@v18.0.0
