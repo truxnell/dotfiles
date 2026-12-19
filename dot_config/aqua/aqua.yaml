@@ -3,7 +3,7 @@ registries:
     ref: v4.607.0 # renovate: depName=aquaproj/aqua-registry
 packages:
   - name: twpayne/chezmoi@v2.75.0
-  - name: starship/starship@v1.28.0
+  - name: starship/starship@v1.28.1
   - name: BurntSushi/ripgrep@16.0.0
   - name: sharkdp/fd@v10.5.2
   - name: sharkdp/bat@v0.27.0
